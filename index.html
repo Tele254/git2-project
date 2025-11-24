@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsPortal - Minimalist Design</title>
+    <link rel="stylesheet" href="minimalist.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>NewsPortal</h1>
+                <p>Minimalist News Experience</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">World</a></li>
+                    <li><a href="#">Tech</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="featured">
+            <div class="featured-article">
+                <div class="featured-image"></div>
+                <div class="featured-content">
+                    <span class="category">Technology</span>
+                    <h2>AI Revolution: How Machine Learning is Changing Everything</h2>
+                    <p>Artificial intelligence continues to transform industries at an unprecedented pace, with new breakthroughs announced weekly.</p>
+                    <div class="meta">
+                        <span class="author">By Sarah Johnson</span>
+                        <span class="date">May 15, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="news-grid">
+            <h2 class="section-title">Latest News</h2>
+            <div class="grid" id="news-grid">
+                <!-- News articles will be loaded by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 NewsPortal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="minimalist.js"></script>
+</body>
+</html>
